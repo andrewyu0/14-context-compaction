@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 384 152" fill="none">
+	<defs>
+		<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+			<circle cx="2" cy="2" r=".9" fill="#b7c9ee"/>
+		</pattern>
+		<pattern id="grid" width="11" height="11" patternUnits="userSpaceOnUse">
+			<path d="M0 11V0H11" stroke="#fff" stroke-width="1" opacity=".64"/>
+		</pattern>
+		<linearGradient id="mist">
+			<stop stop-color="#fff" stop-opacity="0"/><stop offset=".27" stop-color="#fff"/>
+			<stop offset=".91" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+		</linearGradient>
+		<mask id="fade"><rect width="384" height="152" fill="url(#mist)"/></mask>
+		<linearGradient id="flow">
+			<stop stop-color="#416ff6" stop-opacity="0"/><stop offset="1" stop-color="#416ff6"/>
+		</linearGradient>
+		<linearGradient id="face" x1="0" y1="0" x2=".8" y2="1">
+			<stop stop-color="#244df2"/><stop offset="1" stop-color="#739dff"/>
+		</linearGradient>
+		<linearGradient id="edge" x2=".1" y2="1">
+			<stop stop-color="#6385fc"/><stop offset="1" stop-color="#173ed2"/>
+		</linearGradient>
+		<g id="pane" stroke="#2854e7" stroke-linejoin="round" stroke-width=".85">
+			<path d="m0 0 66-33 6 3L6 3Z" fill="#bbceff"/>
+			<path d="m0 0 6 3v77l-6-3Z" fill="url(#edge)"/>
+			<g transform="matrix(1 -.5 0 1 6 3)">
+				<path d="M0 0h66v77H0z" fill="url(#face)"/>
+				<path d="M0 0h66v77H0z" fill="url(#grid)"/>
+				<path d="M11 22h11v11H11zM33 55h11v11H33zM44 11h11v11H44zM0 44h11v11H0zM55 33h11v11H55z" fill="#fff" opacity=".45" stroke="none"/>
+			</g>
+		</g>
+		<g id="plus" stroke="#779cfa"><path d="M-3.5 0h7M0-3.5v7"/></g>
+	</defs>
+	<g mask="url(#fade)">
+		<path fill="url(#dots)" opacity=".65" d="M0 8h384v134H0z"/>
+		<path d="M26 119h207l67-34h89M1 77h184l65-33h125M18 51h186l59-30h128M55 132h213l44-22h94" stroke="#b6c9fa" stroke-width=".8" stroke-dasharray="3 4"/>
+		<path d="M0 63h256M20 92h260M45 107h243M58 41h172" stroke="url(#flow)" opacity=".7"/>
+		<path d="m183 129 69-34h92l-70 34Z" fill="#dde6ff" opacity=".7"/>
+		<use xlink:href="#pane" x="177" y="50" opacity=".18"/>
+		<use xlink:href="#pane" x="208" y="50" opacity=".32"/>
+		<use xlink:href="#pane" x="239" y="50" opacity=".56"/>
+		<use xlink:href="#pane" x="270" y="50"/>
+		<g fill="#b4cafe">
+			<path d="M15 42h7v7h-7zM50 84h5v5h-5zM44 111h7v7h-7zM72 70h8v8h-8zM105 22h5v5h-5zM103 88h6v6h-6zM123 56h5v5h-5zM148 110h10v10h-10zM170 84h6v6h-6zM145 32h10v10h-10zM188 23h6v6h-6zM135 75h9v9h-9zM193 67h9v9h-9zM226 100h7v7h-7z"/>
+		</g>
+		<g fill="#779fff">
+			<path d="M60 47h6v6h-6zM89 100h8v8h-8zM111 114h4v4h-4zM86 36h4v4h-4zM128 92h6v6h-6zM111 68h7v7h-7zM152 53h9v9h-9zM168 67h6v6h-6zM156 96h6v6h-6zM188 112h7v7h-7zM219 39h11v11h-11zM208 85h9v9h-9zM236 65h6v6h-6z"/>
+		</g>
+		<g fill="#3260ed">
+			<path d="M68 89h5v5h-5zM90 58h8v8h-8zM121 40h6v6h-6zM106 99h4v4h-4zM135 110h5v5h-5zM149 81h9v9h-9zM166 40h7v7h-7zM178 58h8v8h-8zM184 90h11v11h-11zM201 44h6v6h-6zM218 58h10v10h-10zM216 105h7v7h-7zM241 86h8v8h-8z"/>
+		</g>
+		<use xlink:href="#plus" x="62" y="119"/><use xlink:href="#plus" x="134" y="20"/><use xlink:href="#plus" x="351" y="119"/><use xlink:href="#plus" x="362" y="43"/>
+	</g>
+</svg>
